@@ -29411,5 +29411,23 @@ const data4: Protocol[] = [
     audit_links: ["https://github.com/Legion-Team/legion-protocol-contracts/tree/master/audits"],
     listedAt: 1759188237
   },
+{
+  id: "veildex",
+  name: "VeilDex",
+  slug: "veildex",
+  displayName: "VeilDex",
+  description: "VeilDex is a privacy-preserving decentralized exchange built on the Coti Blockchain, offering secure and anonymous trading, staking, and project launches. VeilDex empowers users with confidential DeFi interactions, protecting their identity while providing liquidity, yield farming, and token launchpad solutions. Experience next-level privacy, seamless performance, and decentralized governance all in one platform.",
+  links: {
+    website: "https://www.veildex.com/overview",
+    twitter: "https://x.com/Veil_Dex",
+    telegram: "https://t.me/VeilDexOfficial",
+    discord: "https://discord.gg/GSjtEpMR"
+  },
+  chains: ["COTI"],
+  chainId: 2632500,
+  explorer: "https://mainnet.cotiscan.io",
+  rpc: "https://mainnet.coti.io/rpc",
+  category: "Dexs",
+},
 ];
 export default data4;
